@@ -60,4 +60,5 @@ events.out.tfevents.*
 *.docx
 *.tex
 *.bib
-
+# Paper figure for the README
+!/assets/framework.png
