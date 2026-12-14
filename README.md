@@ -18,7 +18,7 @@ All three detectors were trained on ProGAN images and their real counterparts. T
 
 | Detector | UFD ACC (%) | UFD AP (%) | GenImage ACC (%) | GenImage AP (%) |
 |:--|--:|--:|--:|--:|
-| LTD (retrained) | 92.75 | 99.41 | 83.71 | 96.11 |
+| LTD  | 92.75 | 99.41 | 83.71 | 96.11 |
 | Patch-LTD | 94.93 | 99.40 | 88.25 | 96.07 |
 | **FG-PTD** | **95.52** | **99.48** | **89.88** | **96.30** |
 
